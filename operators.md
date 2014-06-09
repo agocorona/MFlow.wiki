@@ -151,3 +151,5 @@ This is the ordering of precedence of the main operators:
 *  <**, **>
 *  <|>
 *  <<<
+
+For a tutorial of how to use them within an application the [FP Complete introduction to MFlow](https://www.fpcomplete.com/user/agocorona/MFlow-tutoria)
