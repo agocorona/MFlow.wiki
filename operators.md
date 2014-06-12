@@ -2,20 +2,20 @@ Introduction to operators:
 
 A page is made of combination of widgets. A widget run in the server (That will change with the upcoming browser widgets). 
 
-Basically. a widget return a HTML rendering to be sent to the browser and a result to be processed by the server. The page is a combination of widgets. How to combine them? with the operators:
+Basically. a widget return a HTML rendering to be sent to the browser and also a result to be processed by the server. The page is a combination of widgets. How to combine them? with the operators:
 
 `<|>` combine two widgets and return either the first if it validates, or the second, if validates, or failure if none of them validates. It is a general haskell combinator: the alternative combinator.
 
 
 "validated" means that the user sent a request with values for this widget and their values are OK.
 
-as long as all of them return the same kind of data. In haskell that restriction  is expressed as:
+Both widgets must return the same kind of data. In haskell that restriction  is expressed as:
 
       (<|>) :: widget a  -> widget a -> widget a
 
-`widget` here is really is `View rendering monad`. So the type signature is:
+`widget` here is defined as `View rendering monad`. So the type signature is:
 
-      (<|>) :: View rendering monad  -> View rendering monad -> View rendering monad
+      (<|>) :: View rendering monad a -> View rendering monad a-> View rendering monad a
 
 That means that this operator takes two widgets with the same kind of rendering , the same kind of monad (normally the IO monad) , and the same kind of return value and return another widget of the same type that would return a value according with what I have said above.
 
@@ -29,13 +29,13 @@ For example:
      
        wlink True "accept"  <|>  wlink False "deny"
 
-Is a widget that return either True of False, and produces two links with "accept " and "deny" texts together. To separate them, we need additional rendering .
+Is a widget that return either `True` of `False`, and produces two links with "accept " and "deny" texts together. To separate them, we need additional rendering .
 
 that is valid haskell code::
        widget1 <|> widget2 <|> widget3 .....
 
 
-That is because `widget1` and `widget2` will be combined and will return a widget that will be combined with widget3 and so on. 
+That is because `widget1` and `widget2` will be combined and will return a combined widget that will be combined with widget3 and so on. 
 
 More operators:  
 
@@ -44,7 +44,7 @@ More operators:
 If the second is ignored why to put it in the first place? Because we need his HTML code, not his result.  All applicative combinators in the case of MFlow, return the rendering of all their widgets.
 
 
-That is the reason why the standar `<*`  applicative combinator is not used: this operator ignores both the result and the rendering of the second operand when the first does not validate. `<**` ever return the rendering of both, no matter if the first validates or not.
+That is the reason why the standar `<*`  applicative combinator is not used: this operator, due to the definition of the Widget data type, ignores both the result and the rendering of the second operand when the first does not validate. `<**` ever return the rendering of both, no matter if the first validates or not.
 
 For example, this is a combination of a text box and a button. The result is the one of the text box:
 
@@ -56,7 +56,7 @@ Then there are additional standard applicative combinators `<$>` and  `<*>`. Let
 
        data Person = Person {name :: String, age :: Int, address :: String}
 
-This is a widget that return `Person` data entered by the user:
+This is a widget that return `Person` data , when the three text boxes entered by the user:
 
        Person <$> getString Nothing
               <*> getInt Nothing
