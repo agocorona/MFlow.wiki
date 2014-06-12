@@ -1,6 +1,6 @@
 Introduction to operators:
 
-A page is made of combination of widgets. A widget run in the server (That will change with the upcoming browser widgets). 
+A page is made of a combination of widgets. A widget run in the server (That will change with the upcoming browser widgets). 
 
 Basically. a widget return a HTML rendering to be sent to the browser and also a result to be processed by the server. The page is a combination of widgets. How to combine them? with the operators:
 
