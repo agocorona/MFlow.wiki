@@ -90,11 +90,13 @@ server & client will have capabilities + dynamic attributes: server and client l
 
 The EDSL will decide where the execute the code depending on the above capabilities & attributes
            
-### Cloud:
+## Cloud platform
 
-MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.  It will use an extension of the above mentioned web architecture for moving code and disgtribution of resources.
+MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load and data.  It will use an extension of the above mentioned web architecture for moving code and disgtribution of resources.
 
-The goal is an unified architecture for the Web an the cloud where the Browser is one mode node in the cloud and an unified computing EDSL language for IT.
+Use the MFlow de-inversion of control, backtraking, login and recovery to handle the weak coupling between cloud nodes.
+
+The goal is an unified architecture for the Web an the cloud where the Browser is one mode node in the cloud and an unified haskell-embedded language for IT.
     
 [An unified language for the web and the cloud](http://haskell-web.blogspot.com.es/2014/09/mi-vision-for-single-high-level.html)
               
