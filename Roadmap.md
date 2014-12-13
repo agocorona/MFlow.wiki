@@ -13,7 +13,9 @@
         
   + [ghcjs](https://github.com/ghcjs)
 
-### Extending it to run in Cordova/phonegap and all the cordova compatible smarphone frameworks
+### Cordova/Phonegap/ionic
+
+Extending it to run in Cordova/phonegap and all the cordova compatible smarphone frameworks. Done with configurable events.
   
   + [Demo using perch](https://gist.github.com/agocorona/1e141788b4cbfaec5bfc)
  
