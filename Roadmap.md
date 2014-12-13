@@ -1,16 +1,21 @@
 # Roadmap
 ## [RefSerialize](https://github.com/agocorona/RefSerialize)
 serialization keeping internal references. Necessary for "organic" efficient logging and recovery 
+
 Need some refactorization
+
 ## [TCache](https://github.com/agocorona/TCache)
 Database cache
+
 completed
+
 ## [Workflow](https://github.com/agocorona/RefSerialize)
 logging, recovery of process state and workflow EDSL
 need a rewrite of Patterns.hs using applicatice combinators.
 ## MFlow
 Server-side  web framework and application integration platform
-Is the backbone of all the other functionalities
+It is the backbone of all the other functionalities
+
 essentially completed
 
 ## [hplayground](https://github.com/agocorona/hplayground)
