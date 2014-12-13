@@ -5,7 +5,7 @@ serialization keeping internal references. Necessary for "organic" efficient log
 Need some refactorization
 
 ## [TCache](https://github.com/agocorona/TCache)
-Database cache
+STM Database cache
 
 completed
 
@@ -15,7 +15,8 @@ logging, recovery of process state and workflow EDSL
 need a rewrite of Patterns.hs using applicatice combinators.
 
 ## [MFlow](https://github.com/agocorona/MFlow/wiki/Roadmap)
-Server-side  web framework and application integration platform
+Server-side  web framework and application integration platform.
+
 It is the backbone of all the other functionalities
 
 essentially completed
