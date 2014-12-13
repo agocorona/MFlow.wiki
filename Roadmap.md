@@ -18,7 +18,7 @@ Logging, recovery of process state and workflow EDSL
 need a rewrite of Patterns.hs using applicative combinators.
 
 ## [MFlow](https://github.com/agocorona/MFlow/wiki/Roadmap)
-Server-side  web framework and application integration platform.
+Server-side  web framework and [application integration](https://www.fpcomplete.com/school/to-infinity-and-beyond/competition-winners/how-haskell-can-solve-the-integration-problem) platform.
 
 It is the backbone of all the other functionalities
 
