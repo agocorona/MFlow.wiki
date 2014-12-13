@@ -1,18 +1,22 @@
 # Roadmap
 ## [RefSerialize](https://github.com/agocorona/RefSerialize)
+serialization keeping internal references. Necessary for "organic" efficient logging and recovery 
 Need some refactorization
 ## [TCache](https://github.com/agocorona/TCache)
+Database cache
 completed
 ## [Workflow](https://github.com/agocorona/RefSerialize)
+logging, recovery of process state and workflow EDSL
 need a rewrite of Patterns.hs using applicatice combinators.
 ## MFlow
+Server-side  web framework and application integration platform
+Is the backbone of all the other functionalities
 essentially completed
 
 ## [hplayground](https://github.com/agocorona/hplayground)
    Practically finished, with extensible events.
    it is the EDSL of MFlow for composing pages, but running fully in the browser
-   Therefore it is a Single page, client side framework
-   uses [Perch](https://github.com/agocorona/haste-perch)
+   Therefore it is a Single page, client side framework. It uses [Perch](https://github.com/agocorona/haste-perch)
 ### Perch 
    is an EDSL with the syntax of Blaze.Html running in the browser, updating the DOM tree
    Run using the [Haste compiler](https://github.com/valderman/haste-compiler/blob/master/libraries/haste-lib/src/Haste/DOM.hs)
