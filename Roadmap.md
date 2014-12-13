@@ -9,14 +9,15 @@
    Run using the [Haste compiler](https://github.com/valderman/haste-compiler/blob/master/libraries/haste-lib/src/Haste/DOM.hs)
 
 ### Porting it now to:
-        +[purescript](https://github.com/purescript/purescript) and 
+  + [purescript](https://github.com/purescript/purescript) and 
         
-        +[ghcjs](https://github.com/ghcjs)
+  + [ghcjs](https://github.com/ghcjs)
 
 ### Extending it to run in Cordova/phonegap and all the cordova compatible smarphone frameworks
-        +[Demo using perch](https://gist.github.com/agocorona/1e141788b4cbfaec5bfc)
+  
+  + [Demo using perch](https://gist.github.com/agocorona/1e141788b4cbfaec5bfc)
  
-       +Demo using full hplayground (hang it)
+  + Demo using full hplayground (hang it)
 
 ### To complete the spreadsheet example
 
@@ -53,17 +54,23 @@ Compilations will be cached
 addition of `onServer` to hplayground to execute code in the server
               will be implemented as a AJAX server service
              
-       + Phase II
-         a common EDSL for server and browser with dynamic inBrowser and onServer execution depending on runtime conditions and capabilities of server and browser.
-           each sentence will have attributes of capabilities demanded: database query, display HTML, JS execution etc
-           server, client will have capabilities
-           server and client load
-           The EDSL will decide where the execute the code depending on them
+#### Phase II
+
+A common EDSL for server and browser with dynamic inBrowser and onServer execution depending on runtime conditions and capabilities of server and browser.
+
+Each sentence will have attributes of capabilities demanded: database query, display HTML, JS execution etc
+
+server & client will have capabilities + dynamic attributes: server and client load  etc
+
+The EDSL will decide where the execute the code depending on them
            
- + Cloud:
-    MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.
+### Cloud:
+
+MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.  It will use an extension of the web architecture for moving code and disgtribute resources.
+
+The goal is an unified architecture for the Wen an the cloud where the Browser is one mode node in the cloud.
     
-   
+[An unified language for the web and the cloud](http://haskell-web.blogspot.com.es/2014/09/mi-vision-for-single-high-level.html)
               
 
    
