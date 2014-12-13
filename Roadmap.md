@@ -19,7 +19,7 @@ Extending it to run in Cordova/phonegap and all the cordova compatible smarphone
   
   + [Demo using perch](https://gist.github.com/agocorona/1e141788b4cbfaec5bfc)
  
-  + Demo using full hplayground (hang it)
+  + [Demo using full hplayground](https://gist.github.com/agocorona/32a101c358c98bb7085c)
 
 ### To complete the spreadsheet example
 
@@ -70,7 +70,7 @@ The EDSL will decide where the execute the code depending on them
 
 MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.  It will use an extension of the web architecture for moving code and disgtribute resources.
 
-The goal is an unified architecture for the Wen an the cloud where the Browser is one mode node in the cloud.
+The goal is an unified architecture for the Web an the cloud where the Browser is one mode node in the cloud and an unified computing EDSL language for IT.
     
 [An unified language for the web and the cloud](http://haskell-web.blogspot.com.es/2014/09/mi-vision-for-single-high-level.html)
               
