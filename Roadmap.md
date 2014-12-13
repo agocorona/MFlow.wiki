@@ -1,0 +1,70 @@
+# Roadmap
+## [hplayground](https://github.com/agocorona/hplayground)
+   Practically finished, with extensible events.
+   it is the EDSL of MFlow for composing pages, but running fully in the browser
+   Therefore it is a Single page, client side framework
+   uses [Perch](https://github.com/agocorona/haste-perch)
+### Perch 
+   is an EDSL with the syntax of Blaze.Html running in the browser, updating the DOM tree
+   Run using the [Haste compiler](https://github.com/valderman/haste-compiler/blob/master/libraries/haste-lib/src/Haste/DOM.hs)
+
+### Porting it now to:
+        +[purescript](https://github.com/purescript/purescript) and 
+        
+        +[ghcjs](https://github.com/ghcjs)
+
+### Extending it to run in Cordova/phonegap and all the cordova compatible smarphone frameworks
+        +[Demo using perch](https://gist.github.com/agocorona/1e141788b4cbfaec5bfc)
+ 
+       +Demo using full hplayground (hang it)
+
+### To complete the spreadsheet example
+
+### To create more high level widgets for live programming
+
+### To Integrate MFlow and hplayground in a [isomorphic framework](https://www.google.es/search?q=isomorphic+javascript&ie=utf-8&oe=utf-8&gws_rd=cr&ei=JBuMVNm2EcXRywPymIDgCg)
+
+#### Phase 1 
+The page EDSL is the same in MFlow and HPlayground.
+
+create a modifier 
+
+        inBrowser :: Widget a -> View Html a
+
+So that if the page fragment will be compiled as hplayground code and executed in the browser.
+Will seamlessly receive and send responses via AJAX
+
+The Widget monad will be defined in MFlow as a "textualizer" of the haskell code:
+
+            let x= "hello"
+                y= "hi" 
+            in inBrowser  wlink x <|> getString y 
+
+Will be transformed into:
+ 
+            "wlink \"hello\" <|> getSting \"hi\""
+
+Then this text output will be hplayground code, that will be compiled to JScript 
+
+The response will be returned by AJAX.
+
+Compilations will be cached
+
+addition of `onServer` to hplayground to execute code in the server
+              will be implemented as a AJAX server service
+             
+       + Phase II
+         a common EDSL for server and browser with dynamic inBrowser and onServer execution depending on runtime conditions and capabilities of server and browser.
+           each sentence will have attributes of capabilities demanded: database query, display HTML, JS execution etc
+           server, client will have capabilities
+           server and client load
+           The EDSL will decide where the execute the code depending on them
+           
+ + Cloud:
+    MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.
+    
+   
+              
+
+   
+   
