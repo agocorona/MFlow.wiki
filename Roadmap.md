@@ -1,6 +1,6 @@
 # Roadmap
 ## [RefSerialize](https://github.com/agocorona/RefSerialize)
-serialization keeping internal references. Necessary for "organic" efficient logging and recovery 
+Serialization keeping internal references. Necessary for "organic" efficient logging and recovery 
 
 Need some refactorization
 
@@ -10,9 +10,9 @@ STM Database cache
 completed
 
 ## [Workflow](https://github.com/agocorona/RefSerialize)
-logging, recovery of process state and workflow EDSL
+Logging, recovery of process state and workflow EDSL
 
-need a rewrite of Patterns.hs using applicatice combinators.
+need a rewrite of Patterns.hs using applicative combinators.
 
 ## [MFlow](https://github.com/agocorona/MFlow/wiki/Roadmap)
 Server-side  web framework and application integration platform.
