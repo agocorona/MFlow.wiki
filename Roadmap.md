@@ -1,4 +1,7 @@
 # Roadmap
+
+This is my roadmap for the creation of a general Haskell IT platform
+
 ## [RefSerialize](https://github.com/agocorona/RefSerialize)
 Serialization keeping internal references. Necessary for "organic" efficient logging and recovery 
 
@@ -85,11 +88,11 @@ Each sentence will have attributes of capabilities demanded: database query, dis
 
 server & client will have capabilities + dynamic attributes: server and client load  etc
 
-The EDSL will decide where the execute the code depending on them
+The EDSL will decide where the execute the code depending on the above capabilities & attributes
            
 ### Cloud:
 
-MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.  It will use an extension of the web architecture for moving code and disgtribute resources.
+MFlow in the cloud using synchornization, autodeployment (moving code), automatic failover and distribution of request load.  It will use an extension of the above mentioned web architecture for moving code and disgtribution of resources.
 
 The goal is an unified architecture for the Web an the cloud where the Browser is one mode node in the cloud and an unified computing EDSL language for IT.
     
