@@ -1,4 +1,13 @@
 # Roadmap
+## [RefSerialize](https://github.com/agocorona/RefSerialize)
+Need some refactorization
+## [TCache](https://github.com/agocorona/TCache)
+completed
+## [Workflow](https://github.com/agocorona/RefSerialize)
+need a rewrite of Patterns.hs using applicatice combinators.
+## MFlow
+essentially completed
+
 ## [hplayground](https://github.com/agocorona/hplayground)
    Practically finished, with extensible events.
    it is the EDSL of MFlow for composing pages, but running fully in the browser
