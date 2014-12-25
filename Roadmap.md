@@ -32,7 +32,7 @@ essentially completed
    is an EDSL with the syntax of Blaze.Html running in the browser, updating the DOM tree
    Run using the [Haste compiler](https://github.com/valderman/haste-compiler/blob/master/libraries/haste-lib/src/Haste/DOM.hs)
 
-### Porting it now to:
+### Porting hplayground and Perch to:
   + [purescript](https://github.com/purescript/purescript) and 
         
   + [ghcjs](https://github.com/ghcjs)
