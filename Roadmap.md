@@ -37,6 +37,11 @@ essentially completed
         
   + [ghcjs](https://github.com/ghcjs)
 
+### Porting hplayground to some window framework like GTK
+
+That could be done since the MFlow-hplayground EDSL it is rendering independent. Need a new instance of
+`FormInput` for GTK widgets basically.
+
 ### Cordova/Phonegap/ionic
 
 Extending it to run in Cordova/phonegap and all the cordova compatible smarphone frameworks. Done with configurable events.
@@ -48,7 +53,7 @@ Extending it to run in Cordova/phonegap and all the cordova compatible smarphone
 ### To complete the spreadsheet example
 
 ### To create more high level widgets for live programming
-
+ 
 ## To Integrate MFlow and hplayground in a [isomorphic framework](https://www.google.es/search?q=isomorphic+javascript&ie=utf-8&oe=utf-8&gws_rd=cr&ei=JBuMVNm2EcXRywPymIDgCg)
 
 #### Phase 1 
