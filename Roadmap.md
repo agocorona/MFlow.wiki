@@ -40,7 +40,7 @@ essentially completed
 ### Porting hplayground to some window framework like GTK
 
 That could be done since the MFlow-hplayground EDSL it is rendering independent. Need a new instance of
-`FormInput` for GTK widgets basically.
+`FormInput` for GTK widgets basically. Since the EDSL used by MFlow and hplayground for the creation of widgets is fully composable, to have the same EDSL for some GUI toolkit would make this the first GUI toolkit ever that have composable widgets.
 
 ### Cordova/Phonegap/ionic
 
@@ -53,6 +53,15 @@ Extending it to run in Cordova/phonegap and all the cordova compatible smarphone
 ### To complete the spreadsheet example
 
 ### To create more high level widgets for live programming
+
+## Transient
+Transient is intended to be a simple monad/applicative/monoid  fully charged with all the possible effects that a pogrammer may need from the beginning. It is intended for newbies to haskell in order to experiment the full power of Haskell without the need to know about category theory, how to define monads or how to use monad transformers. It is intended to make people productive using haskell from the first week of learning. Since it will have all major effects, it will permit to program at the specification level. A detail of the philosphy behind is this:
+
+https://www.fpcomplete.com/tutorial-edit/An%20EDSL%20for%20hard%20working%20IT%20programmers
+
+I recently implemented the backtracking mechanism of MFlow using the Transient monad facilities by adding additional primitives without changing the monad instance. 
+
+Transient is essentially, the monad of Hplayground. In the long term MFLow and hplayground will be integrated in Transient.  Transient has now a basic console interface that permits the creation of fully composable services. Finally, this EDSL will execute and distribute programs in the cloud and interact with the user in web browser, GUIs and console applications depending on the capabilities and need of the user.
  
 ## To Integrate MFlow and hplayground in a [isomorphic framework](https://www.google.es/search?q=isomorphic+javascript&ie=utf-8&oe=utf-8&gws_rd=cr&ei=JBuMVNm2EcXRywPymIDgCg)
 
